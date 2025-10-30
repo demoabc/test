@@ -1,0 +1,32 @@
+<style>
+  #toTop {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  width: 60px;
+  height: 60px;
+
+  /* 關鍵三行：讓 TOP 置中 */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: #174ea6;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  font-size: 16px;
+  cursor: pointer;
+  box-shadow: 0 6px 16px rgba(0,0,0,.15);
+}
+#toTop:hover {
+  filter: brightness(1.1) blur(1px);
+}
+nav {
+  height: 100px;
+  width: 100px;
+  background: red;
+}
+</style>
+<nav></nav>
+<button id="toTop"><span>↑</span></button>
